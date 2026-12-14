@@ -6,8 +6,6 @@ import { Feed } from 'feed'
 const hostname = 'https://c-noblet.github.io'
 const email = 'c.noblet@reply.com'
 
-const gitlabIcon =
-  '<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m23.6 9.6-.03-.09L20.3 1a.85.85 0 0 0-1.67.1l-2.2 6.8H7.57L5.37 1.1A.85.85 0 0 0 3.7 1L.43 9.5l-.03.1a6.06 6.06 0 0 0 2 7l.01.01.03.02 4.97 3.72 2.46 1.86 1.5 1.13a1 1 0 0 0 1.2 0l1.5-1.13 2.46-1.86 5-3.74.01-.01a6.06 6.06 0 0 0 2-7Z"/></svg>'
 const mailIcon =
   '<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 6.1L19.8 6H4.2ZM20 7.9l-7.4 5.8a1 1 0 0 1-1.2 0L4 7.9V18h16V7.9Z"/></svg>'
 
@@ -15,8 +13,6 @@ const common = {
   socialLinks: [
     { icon: 'github', link: 'https://github.com/c-noblet', ariaLabel: 'GitHub' },
     { icon: 'linkedin', link: 'https://www.linkedin.com/in/corentin-noblet/', ariaLabel: 'LinkedIn' },
-    { icon: { svg: gitlabIcon }, link: 'https://gitlab.com/c-noblet', ariaLabel: 'GitLab' },
-    { icon: 'codepen', link: 'https://codepen.io/c-noblet', ariaLabel: 'Codepen' },
     { icon: { svg: mailIcon }, link: `mailto:${email}`, ariaLabel: 'Email' }
   ],
   footer: { copyright: '© 2022–present Corentin Noblet' }

@@ -13,8 +13,6 @@ const subtitle = computed(() =>
 const links = computed(() => [
   { text: 'GitHub', href: 'https://github.com/c-noblet' },
   { text: 'LinkedIn', href: 'https://www.linkedin.com/in/corentin-noblet/' },
-  { text: 'GitLab', href: 'https://gitlab.com/c-noblet' },
-  { text: 'Codepen', href: 'https://codepen.io/c-noblet' },
   { text: 'Email', href: 'mailto:c.noblet@reply.com' },
   { text: 'RSS', href: withBase(`/${l.value}/feed.xml`) }
 ])
