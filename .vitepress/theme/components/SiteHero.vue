@@ -28,7 +28,7 @@ const links = computed(() => [
       <h1 class="site-hero__name">Corentin Noblet</h1>
       <p class="site-hero__title">
         Full Stack Software Engineer
-        <a href="https://wizards-technologies.com/" target="_blank" rel="noopener">@Wizards Technologies 🧙‍♂️</a>
+        <a href="https://www.reply.com/wizards-reply/en" target="_blank" rel="noopener">@Wizards Reply 🧙‍♂️</a>
       </p>
       <p class="site-hero__subtitle">{{ subtitle }}</p>
       <ul class="site-hero__links">
