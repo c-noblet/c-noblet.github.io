@@ -1,6 +1,6 @@
 ---
 title: "Tracing decisions so AI agents can rely on them"
-date: 2026-11-20
+date: 2026-11-20T10:00:00
 tags: ["Tech Show Paris", "AI", "Architecture"]
 description: "I attended Tech Show Paris on November 19."
 image: /img/posts/en/post-1.png

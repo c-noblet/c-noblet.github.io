@@ -1,6 +1,6 @@
 ---
 title: "What changes for engineering teams"
-date: 2026-11-20
+date: 2026-11-20T12:00:00
 tags: ["Tech Show Paris", "AI", "Organization"]
 description: "The last part of my Tech Show Paris debrief: organization."
 image: /img/posts/en/post-3.png

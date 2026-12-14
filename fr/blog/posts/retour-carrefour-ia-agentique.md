@@ -1,6 +1,6 @@
 ---
 title: "Retour d'expérience Carrefour sur l'IA agentique dans le cycle logiciel"
-date: 2026-11-20
+date: 2026-11-20T11:00:00
 tags: ["Tech Show Paris", "IA", "Agents"]
 description: "Parmi les sessions du Tech Show Paris, le retour de Carrefour sur son cycle de vie logiciel était l'un des plus concrets."
 image: /img/posts/fr/post-2.png

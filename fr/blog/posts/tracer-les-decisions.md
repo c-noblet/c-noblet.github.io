@@ -1,6 +1,6 @@
 ---
 title: "Tracer les décisions pour que les agents IA puissent s'y appuyer"
-date: 2026-11-20
+date: 2026-11-20T10:00:00
 tags: ["Tech Show Paris", "IA", "Architecture"]
 description: "J'ai assisté au Tech Show Paris le 19 novembre."
 image: /img/posts/fr/post-1.png

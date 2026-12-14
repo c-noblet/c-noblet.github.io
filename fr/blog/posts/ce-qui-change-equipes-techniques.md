@@ -1,6 +1,6 @@
 ---
 title: "Ce qui change pour les équipes techniques"
-date: 2026-11-20
+date: 2026-11-20T12:00:00
 tags: ["Tech Show Paris", "IA", "Organisation"]
 description: "Dernier volet de mon retour du Tech Show Paris : l'organisation."
 image: /img/posts/fr/post-3.png

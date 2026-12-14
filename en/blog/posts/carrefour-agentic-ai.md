@@ -1,6 +1,6 @@
 ---
 title: "Carrefour's experience with agentic AI across the software lifecycle"
-date: 2026-11-20
+date: 2026-11-20T11:00:00
 tags: ["Tech Show Paris", "AI", "Agents"]
 description: "Among the Tech Show Paris sessions, Carrefour's talk on its software lifecycle was one of the most concrete."
 image: /img/posts/en/post-2.png
