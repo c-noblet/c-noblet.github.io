@@ -47,7 +47,7 @@ export default defineConfig({
       lang: 'fr',
       link: '/fr/',
       title: 'Corentin Noblet',
-      description: 'Ingénieur logiciel Full Stack, passionné d’informatique.',
+      description: 'Lead développeur Full Stack, passionné d’informatique.',
       themeConfig: {
         ...common,
         nav: [
