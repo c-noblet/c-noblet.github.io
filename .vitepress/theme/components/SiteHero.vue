@@ -21,7 +21,7 @@ const links = computed(() => [
 </script>
 
 <template>
-  <section class="site-hero" :style="{ backgroundImage: `url(${withBase('/img/banner.jpg')})` }">
+  <section class="site-hero" :style="{ backgroundImage: `url(${withBase('/img/triangle.svg')})` }">
     <div class="site-hero__veil" />
     <div class="site-hero__inner">
       <img class="site-hero__avatar" :src="withBase('/img/avatar.jpg')" alt="Corentin Noblet" width="144" height="144" />
@@ -49,15 +49,17 @@ const links = computed(() => [
   position: relative;
   background-size: cover;
   background-position: center;
+  background-color: #6a7dc9;
   color: #fff;
   text-align: center;
+  text-shadow: 0 1px 6px rgb(30 40 100 / 0.55);
   isolation: isolate;
 }
 .site-hero__veil {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(180deg, rgb(20 22 38 / 0.72), rgb(20 22 38 / 0.9));
+  background: rgb(30 40 100 / 0.2);
 }
 .site-hero__inner {
   max-width: 720px;
@@ -69,7 +71,7 @@ const links = computed(() => [
   height: 144px;
   border-radius: 50%;
   border: 4px solid rgb(255 255 255 / 0.85);
-  box-shadow: 0 8px 32px rgb(0 0 0 / 0.4);
+  box-shadow: 0 8px 32px rgb(30 40 100 / 0.45);
   object-fit: cover;
   display: block;
   margin: 0 auto;
@@ -87,7 +89,7 @@ const links = computed(() => [
 }
 .site-hero__title a,
 .site-hero__links a {
-  color: #c9d3ff;
+  color: #fff;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -95,7 +97,7 @@ const links = computed(() => [
   margin: 16px auto 0;
   max-width: 560px;
   line-height: 1.6;
-  color: #e6e9f5;
+  color: #fff;
 }
 .site-hero__links {
   display: flex;
@@ -117,6 +119,7 @@ const links = computed(() => [
   border-radius: 999px;
   background: #fff;
   color: #2f3b73;
+  text-shadow: none;
   font-weight: 600;
   text-decoration: none;
   border: 2px solid #fff;
