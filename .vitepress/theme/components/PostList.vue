@@ -72,7 +72,7 @@ const fmt = (iso: string) =>
   transition: border-color 0.2s, transform 0.2s;
 }
 .post-card:hover { border-color: var(--vp-c-brand-1); transform: translateY(-2px); }
-.post-card__img img { width: 100%; height: auto; display: block; border-radius: 10px; }
+.post-card__img img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--vp-c-divider); }
 .post-card time { font-size: 0.85rem; color: var(--vp-c-text-2); }
 .post-card__title { margin: 4px 0 8px !important; padding: 0 !important; border: 0 !important; font-size: 1.25rem; line-height: 1.35; letter-spacing: 0; }
 .post-card__title a { color: var(--vp-c-text-1); text-decoration: none; }

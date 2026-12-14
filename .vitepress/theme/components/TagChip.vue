@@ -14,8 +14,8 @@ defineProps<{ tag: string; href?: string; active?: boolean }>()
   font-size: 0.8rem;
   font-weight: 500;
   line-height: 1.7;
-  color: var(--vp-c-brand-1);
-  background: var(--vp-c-brand-soft);
+  color: var(--chip-fg);
+  background: var(--chip-bg);
   border: 1px solid transparent;
   text-decoration: none;
   cursor: default;

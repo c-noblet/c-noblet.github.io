@@ -26,6 +26,7 @@ export default defineConfig({
   title: 'Corentin Noblet',
   description: 'Full Stack Software Engineer, passionate about IT.',
   appearance: 'dark',
+  markdown: { theme: { light: 'one-light', dark: 'one-dark-pro' } },
   cleanUrls: true,
   lastUpdated: false,
   sitemap: { hostname },
