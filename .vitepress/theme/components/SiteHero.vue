@@ -15,7 +15,7 @@ const links = computed(() => [
   { text: 'LinkedIn', href: 'https://www.linkedin.com/in/corentin-noblet/' },
   { text: 'GitLab', href: 'https://gitlab.com/c-noblet' },
   { text: 'Codepen', href: 'https://codepen.io/c-noblet' },
-  { text: 'Email', href: 'mailto:corentin.noblet@protonmail.com' },
+  { text: 'Email', href: 'mailto:c.noblet@reply.com' },
   { text: 'RSS', href: withBase(`/${l.value}/feed.xml`) }
 ])
 </script>

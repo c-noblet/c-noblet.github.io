@@ -4,7 +4,7 @@ import { createContentLoader, defineConfig, type HeadConfig } from 'vitepress'
 import { Feed } from 'feed'
 
 const hostname = 'https://c-noblet.github.io'
-const email = 'corentin.noblet@protonmail.com'
+const email = 'c.noblet@reply.com'
 
 const gitlabIcon =
   '<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m23.6 9.6-.03-.09L20.3 1a.85.85 0 0 0-1.67.1l-2.2 6.8H7.57L5.37 1.1A.85.85 0 0 0 3.7 1L.43 9.5l-.03.1a6.06 6.06 0 0 0 2 7l.01.01.03.02 4.97 3.72 2.46 1.86 1.5 1.13a1 1 0 0 0 1.2 0l1.5-1.13 2.46-1.86 5-3.74.01-.01a6.06 6.06 0 0 0 2-7Z"/></svg>'
