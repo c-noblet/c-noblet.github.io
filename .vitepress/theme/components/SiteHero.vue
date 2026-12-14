@@ -27,7 +27,7 @@ const links = computed(() => [
       <img class="site-hero__avatar" :src="withBase('/img/avatar.jpg')" alt="Corentin Noblet" width="144" height="144" />
       <h1 class="site-hero__name">Corentin Noblet</h1>
       <p class="site-hero__title">
-        Full Stack Software Engineer
+        Lead Full Stack Software Engineer
         <a href="https://www.reply.com/wizards-reply/en" target="_blank" rel="noopener">@Wizards Reply 🧙‍♂️</a>
       </p>
       <p class="site-hero__subtitle">{{ subtitle }}</p>

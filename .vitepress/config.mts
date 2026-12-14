@@ -24,7 +24,7 @@ const common = {
 
 export default defineConfig({
   title: 'Corentin Noblet',
-  description: 'Full Stack Software Engineer, passionate about IT.',
+  description: 'Lead Full Stack Software Engineer, passionate about IT.',
   appearance: 'dark',
   markdown: { theme: { light: 'one-light', dark: 'one-dark-pro' } },
   cleanUrls: true,
@@ -73,7 +73,7 @@ export default defineConfig({
       lang: 'en',
       link: '/en/',
       title: 'Corentin Noblet',
-      description: 'Full Stack Software Engineer, passionate about IT.',
+      description: 'Lead Full Stack Software Engineer, passionate about IT.',
       themeConfig: {
         ...common,
         nav: [

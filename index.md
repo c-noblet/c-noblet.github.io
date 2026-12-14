@@ -1,7 +1,7 @@
 ---
 layout: false
 title: Corentin Noblet
-description: Full Stack Software Engineer, passionate about IT.
+description: Lead Full Stack Software Engineer, passionate about IT.
 ---
 
 <RootRedirect />
