@@ -1,0 +1,26 @@
+{
+  "name": "c-noblet.github.io",
+  "version": "1.0.0",
+  "description": "Personal site of Corentin Noblet",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/c-noblet/c-noblet.github.io.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/c-noblet/c-noblet.github.io/issues"
+  },
+  "homepage": "https://github.com/c-noblet/c-noblet.github.io#readme",
+  "devDependencies": {
+    "feed": "^6.0.0",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.47"
+  },
+  "private": "true"
+}
